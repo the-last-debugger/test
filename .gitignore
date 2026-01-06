@@ -1,0 +1,29 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+
+# Temp files
+*.tmp
+*.swp
+*.bak
+
+# Env files
+.env
+
+# Coverage reports
+coverage/
